@@ -1,0 +1,13 @@
+
+> wvs-assistencia-tecnica@0.0.0 build
+> tsc && vite build
+
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 1870 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                 [39m[1m[2m  0.56 kB[22m[1m[22m[2m │ gzip:  0.38 kB[22m
+[2mdist/[22m[35massets/index-3-hcmdR2.css  [39m[1m[2m 21.49 kB[22m[1m[22m[2m │ gzip:  4.77 kB[22m
+[2mdist/[22m[36massets/index-CEbOB41J.js   [39m[1m[2m300.95 kB[22m[1m[22m[2m │ gzip: 96.98 kB[22m
+[32m✓ built in 7.00s[39m
